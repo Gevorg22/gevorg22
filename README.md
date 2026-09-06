@@ -36,15 +36,6 @@
 
 ---
 
-### [Online Clothes Store](https://nextjs-clothes-store.vercel.app/)
-An e-commerce platform with a product catalog, shopping cart and email-based authentication.
-
-Features include product filtering, cart state persistence and a complete purchase flow.
-
-**Tech:** Next.js, Prisma, PostgreSQL, NextAuth, TailwindCSS, Zustand, React Hook Form, Zod
-
----
-
 ### [Geo Quiz](https://gevorg22.github.io/geography-quiz/)
 An interactive geography quiz with visualization modes using a **globe and world map**.
 
@@ -56,35 +47,6 @@ Allows users to take quizzes with dynamically generated questions and instant re
 - responsive mobile-first UI
 
 **Tech:** React, TypeScript, Vite, Zustand
-
----
-
-### [Stack Quiz](https://gevorg22.github.io/stack-quiz/)
-An educational platform for testing frontend knowledge.
-
-Users select a topic and take quizzes across different areas (JavaScript, React, TypeScript, HTML, CSS, Web fundamentals, Git).
-
-Provides progress tracking and instant feedback.
-
-**Tech:** React, TypeScript, Next.js
-
----
-
-### [BarCompass](https://gevorg22.github.io/bar-compass-app/)
-A PWA for discovering nearby venues using geolocation, compass navigation and an interactive map.
-
-Supports mobile-first usage and real-time map navigation experience.
-
-**Tech:** Next.js, MapLibre GL, Overpass API, Framer Motion, Zustand
-
----
-
-### [3D Room Configurator](https://gevorg22.github.io/react-three-app/)
-An interactive 3D tool for room visualization and material calculation.
-
-Enables real-time scene manipulation and spatial configuration directly in the browser.
-
-**Tech:** React, React Three Fiber, Three.js, Vite
 
 ---
 
