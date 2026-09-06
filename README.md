@@ -32,10 +32,6 @@
 
 Сборка 52 КБ, из них 19 КБ gzip на JS - критично для Mini App, который открывают прямо из чата.
 
-
-
-Сборка 28 КБ, из них 8.5 КБ gzip на JS - критично для Mini App, который открывают прямо из чата.
-
 **Tech:** TypeScript, Vite, Canvas 2D, Telegram Mini App SDK, Cloudflare Workers, Docker, Caddy
 
 ---
