@@ -37,16 +37,16 @@
 ---
 
 ### [Geo Quiz](https://gevorg22.github.io/geography-quiz/)
-An interactive geography quiz with visualization modes using a **globe and world map**.
+Интерактивная географическая викторина. На экране вращается 3D-глобус, приложение называет страну (или столицу), а игрок должен найти и кликнуть её на карте.
 
-Allows users to take quizzes with dynamically generated questions and instant result tracking.
+Есть фильтры по региону и сложности, подсказка с вращением глобуса, статистика, рекорды, история игр и анализ слабых мест. Полностью адаптировано для мобильных устройств с фиксацией UI при pinch-zoom, звуками и тактильной отдачей.
 
 **Features:**
 - globe-based country visualization
 - interactive world map
 - responsive mobile-first UI
 
-**Tech:** React, TypeScript, Vite, Zustand
+**Tech:** React 19, TypeScript, Vite, D3.js, TopoJSON, Framer Motion, Vitest
 
 ---
 
