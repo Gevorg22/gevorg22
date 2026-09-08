@@ -23,7 +23,7 @@ React, Next.js, TypeScript. В своих проектах закрываю и �
 
 Инфраструктура своя, без облачных бэкенд-сервисов: self-hosted PostgreSQL с PostgREST, GoTrue и Storage на собственной ВМ, деплой через GitHub Actions на self-hosted раннере, Caddy с автоматическим TLS. Каталог статический за счет ISR, персонализация целиком на клиенте, чтобы кэш страниц не ломался. Есть расширение для Chrome, работающее на чужих сайтах вакансий.
 
-**Tech:** Next.js 16 (App Router, Turbopack), React 19, TypeScript, Ant Design 5, Zustand, PostgreSQL 17, PostgREST, GoTrue, pgvector, YandexGPT, Docker, Caddy, GitHub Actions, Yandex Cloud, Vitest, Playwright, Chrome Extension API
+**Tech:** Next.js 16, TypeScript, Ant Design 5, Zustand, PostgreSQL 17, PostgREST, GoTrue, pgvector, YandexGPT, Docker, Caddy, GitHub Actions, Vitest, Playwright, Chrome Extension API
 
 ---
 
