@@ -17,5 +17,3 @@
 - **Деплой и тесты** · Docker, Caddy, GitHub Actions (self-hosted runner), Vitest, Playwright, Vercel
 - **Другие проекты** · React, Vite, Redux, MobX, TanStack Query, Tailwind CSS, shadcn/ui, Sass/CSS Modules, Node.js, Prisma, NextAuth.js, Groq
 - **Визуализация и интеграции** · Recharts, Framer Motion, D3.js, Three.js, Canvas 2D, Telegram Mini Apps, Chrome Extension API
-
-[Telegram](https://t.me/Gevorg1989) · [Почта](mailto:gevorg227@gmail.com)
