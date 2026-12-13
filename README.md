@@ -1,13 +1,13 @@
-**Frontend / Full-stack разработчик и основатель Workaem.** Моя основная специализация — frontend на React и TypeScript. В собственных продуктах отвечаю за интерфейс, API, базу данных, деплой и поддержку после запуска.
+**Frontend / Full-stack разработчик и основатель Workaem.** Моя основная специализация  frontend на React и TypeScript. В собственных продуктах отвечаю за интерфейс, API, базу данных, деплой и поддержку после запуска.
 
 ## Проекты
 
-- **Workaem** — поиск IT-вакансий, аналитика зарплат и ИИ-инструменты для резюме и собеседований. [Сайт](https://www.workaem.com/) · [Обновления](https://www.workaem.com/changelog)
-- **Poker Assistant** — офлайн-тренажёр по Texas Hold’em с расчётом вероятностей, аутов и шансов банка. [Открыть](https://gevorg22.github.io/poker-assistant/) · [Код](https://github.com/Gevorg22/poker-assistant)
-- **Путь джуна** — Canvas-платформер о пути от стажёра до оффера. [Играть](https://game.workaem.com/) · [Telegram](https://t.me/workaem_game_bot/game) · [Код](https://github.com/Gevorg22/workaem-junior-way)
-- **Geo Quiz** — викторина по странам и столицам на интерактивном 3D-глобусе. [Играть](https://gevorg22.github.io/geography-quiz/) · [Код](https://github.com/Gevorg22/geography-quiz)
-- **fitMetrics** — дневник тренировок и питания с аналитикой прогресса. [Открыть](https://fit-metrics-xi.vercel.app/) · [Telegram](https://t.me/fitmetrics_app_bot/fitmetrics) · [Код](https://github.com/Gevorg22/fit-metrics)
-- **Stack Quiz** — тренажёр для frontend-собеседований с тестами и задачами в редакторе кода. [Открыть](https://gevorg22.github.io/stack-quiz/) · [Код](https://github.com/Gevorg22/stack-quiz)
+- **Workaem** - поиск IT-вакансий, аналитика зарплат и ИИ-инструменты для резюме и собеседований. [Сайт](https://www.workaem.com/) · [Обновления](https://www.workaem.com/changelog)
+- **Poker Assistant** - офлайн-тренажёр по Texas Hold’em с расчётом вероятностей, аутов и шансов банка. [Открыть](https://gevorg22.github.io/poker-assistant/) · [Код](https://github.com/Gevorg22/poker-assistant)
+- **Путь джуна** - Canvas-платформер о пути от стажёра до оффера. [Играть](https://game.workaem.com/) · [Telegram](https://t.me/workaem_game_bot/game) · [Код](https://github.com/Gevorg22/workaem-junior-way)
+- **Geo Quiz** - викторина по странам и столицам на интерактивном 3D-глобусе. [Играть](https://gevorg22.github.io/geography-quiz/) · [Код](https://github.com/Gevorg22/geography-quiz)
+- **fitMetrics** - дневник тренировок и питания с аналитикой прогресса. [Открыть](https://fit-metrics-xi.vercel.app/) · [Telegram](https://t.me/fitmetrics_app_bot/fitmetrics) · [Код](https://github.com/Gevorg22/fit-metrics)
+- **Stack Quiz** - тренажёр для frontend-собеседований с тестами и задачами в редакторе кода. [Открыть](https://gevorg22.github.io/stack-quiz/) · [Код](https://github.com/Gevorg22/stack-quiz)
 
 ## Стек
 
