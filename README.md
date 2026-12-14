@@ -1,6 +1,6 @@
 ## О себе
 
-**Frontend / Full-stack разработчик и основатель Workaem.** Моя основная специализация  frontend на React и TypeScript. В собственных продуктах отвечаю за интерфейс, API, базу данных, деплой и поддержку после запуска.
+**Frontend / Full-stack разработчик** Основная специализация  frontend на React и TypeScript. В собственных продуктах отвечаю за интерфейс, API, базу данных, деплой и поддержку после запуска.
 
 ## Проекты
 
@@ -13,7 +13,7 @@
 
 ## Стек
 
-- **Workaem** · Next.js (ISR), TypeScript, Ant Design, Zustand, PostgreSQL, PostgREST, GoTrue, pgvector, YandexGPT
+- **Workaem** · Next.js (ISR), TypeScript, Ant Design, Zustand, PostgreSQL, PostgREST, GoTrue, pgvector
 - **Деплой и тесты** · Docker, Caddy, GitHub Actions (self-hosted runner), Vitest, Playwright, Vercel
 - **Другие проекты** · React, Vite, Redux, MobX, TanStack Query, Tailwind CSS, shadcn/ui, Sass/CSS Modules, Node.js, Prisma, NextAuth.js, Groq
 - **Визуализация и интеграции** · Recharts, Framer Motion, D3.js, Three.js, Canvas 2D, Telegram Mini Apps, Chrome Extension API
